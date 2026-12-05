@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-04T04:40:47.686832Z",
+  "as_of_ist": "2026-12-05T12:24:42.991780Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
       "ticker": "DIVISLAB.NS",
-      "close": 12905.0,
-      "ret5": 0.1163,
-      "vol_surge": 0.34,
+      "close": 12841.0,
+      "ret5": 0.1108,
+      "vol_surge": 0.79,
       "rsi14": 50.0,
-      "score": 0.1155
-    },
-    {
-      "ticker": "HINDUNILVR.NS",
-      "close": 2181.2,
-      "ret5": 0.0302,
-      "vol_surge": 0.73,
-      "rsi14": 50.0,
-      "score": 0.0731
+      "score": 0.1415
     },
     {
       "ticker": "AXISBANK.NS",
-      "close": 1435.5,
-      "ret5": 0.0401,
-      "vol_surge": 0.31,
+      "close": 1443.0,
+      "ret5": 0.0456,
+      "vol_surge": 1.52,
       "rsi14": 50.0,
-      "score": 0.053
+      "score": 0.1378
+    },
+    {
+      "ticker": "HINDUNILVR.NS",
+      "close": 2207.0,
+      "ret5": 0.0424,
+      "vol_surge": 1.53,
+      "rsi14": 50.0,
+      "score": 0.1358
     },
     {
       "ticker": "KOTAKBANK.NS",
-      "close": 524.55,
-      "ret5": 0.0491,
-      "vol_surge": 0.19,
+      "close": 529.95,
+      "ret5": 0.0599,
+      "vol_surge": 1.18,
       "rsi14": 50.0,
-      "score": 0.0517
+      "score": 0.1268
     },
     {
-      "ticker": "TECHM.NS",
-      "close": 922.25,
-      "ret5": 0.0169,
-      "vol_surge": 0.48,
+      "ticker": "HCLTECH.NS",
+      "close": 1438.8,
+      "ret5": 0.0103,
+      "vol_surge": 1.54,
       "rsi14": 50.0,
-      "score": 0.0453
+      "score": 0.1111
     }
   ]
 }
