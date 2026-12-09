@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-08T14:45:46.883453Z",
+  "as_of_ist": "2026-12-09T17:09:23.951864Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
-      "ticker": "TECHM.NS",
-      "close": 958.45,
-      "ret5": 0.0368,
-      "vol_surge": 2.39,
+      "ticker": "HCLTECH.NS",
+      "close": 1604.6,
+      "ret5": 0.1503,
+      "vol_surge": 2.14,
       "rsi14": 50.0,
-      "score": 0.189
+      "score": 0.2628
     },
     {
-      "ticker": "HCLTECH.NS",
-      "close": 1555.0,
-      "ret5": 0.0847,
-      "vol_surge": 1.79,
+      "ticker": "TECHM.NS",
+      "close": 962.25,
+      "ret5": 0.0615,
+      "vol_surge": 1.69,
       "rsi14": 50.0,
-      "score": 0.1872
+      "score": 0.162
+    },
+    {
+      "ticker": "TCS.NS",
+      "close": 2693.0,
+      "ret5": 0.0677,
+      "vol_surge": 1.44,
+      "rsi14": 50.0,
+      "score": 0.1501
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "close": 204.29,
+      "ret5": 0.0584,
+      "vol_surge": 1.33,
+      "rsi14": 50.0,
+      "score": 0.1356
     },
     {
       "ticker": "INFY.NS",
-      "close": 1228.9,
-      "ret5": 0.0444,
-      "vol_surge": 2.02,
+      "close": 1252.8,
+      "ret5": 0.0837,
+      "vol_surge": 0.96,
       "rsi14": 50.0,
-      "score": 0.1698
-    },
-    {
-      "ticker": "TITAN.NS",
-      "close": 4828.7,
-      "ret5": 0.0252,
-      "vol_surge": 1.87,
-      "rsi14": 50.0,
-      "score": 0.145
-    },
-    {
-      "ticker": "DRREDDY.NS",
-      "close": 1446.8,
-      "ret5": 0.0497,
-      "vol_surge": 1.4,
-      "rsi14": 50.0,
-      "score": 0.133
+      "score": 0.1307
     }
   ]
 }
