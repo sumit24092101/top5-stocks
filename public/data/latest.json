@@ -1,5 +1,5 @@
 {
-  "as_of_ist": "2026-12-10T18:42:19.835771Z",
+  "as_of_ist": "2026-12-11T19:57:21.300763Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
@@ -7,7 +7,7 @@
       "ticker": "RELIANCE.NS",
       "close": NaN,
       "ret5": NaN,
-      "vol_surge": 1.25,
+      "vol_surge": 0.81,
       "rsi14": 50.0,
       "score": NaN
     },
@@ -15,7 +15,7 @@
       "ticker": "TCS.NS",
       "close": NaN,
       "ret5": NaN,
-      "vol_surge": 0.87,
+      "vol_surge": 0.72,
       "rsi14": 50.0,
       "score": NaN
     },
@@ -23,7 +23,7 @@
       "ticker": "HDFCBANK.NS",
       "close": NaN,
       "ret5": NaN,
-      "vol_surge": 0.69,
+      "vol_surge": 0.76,
       "rsi14": 50.0,
       "score": NaN
     },
@@ -31,7 +31,7 @@
       "ticker": "INFY.NS",
       "close": NaN,
       "ret5": NaN,
-      "vol_surge": 0.78,
+      "vol_surge": 1.53,
       "rsi14": 50.0,
       "score": NaN
     },
@@ -39,7 +39,7 @@
       "ticker": "ICICIBANK.NS",
       "close": NaN,
       "ret5": NaN,
-      "vol_surge": 0.8,
+      "vol_surge": 0.59,
       "rsi14": 50.0,
       "score": NaN
     }
