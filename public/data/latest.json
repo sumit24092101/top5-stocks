@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-13T18:11:06.558684Z",
+  "as_of_ist": "2026-12-14T19:51:09.435025Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
-      "ticker": "BPCL.NS",
-      "close": 305.0,
-      "ret5": 0.0431,
-      "vol_surge": 2.05,
+      "ticker": "RELIANCE.NS",
+      "close": NaN,
+      "ret5": NaN,
+      "vol_surge": 0.52,
       "rsi14": 50.0,
-      "score": 0.1712
+      "score": NaN
+    },
+    {
+      "ticker": "TCS.NS",
+      "close": NaN,
+      "ret5": NaN,
+      "vol_surge": 0.67,
+      "rsi14": 50.0,
+      "score": NaN
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "close": NaN,
+      "ret5": NaN,
+      "vol_surge": 0.43,
+      "rsi14": 50.0,
+      "score": NaN
     },
     {
       "ticker": "INFY.NS",
-      "close": 1204.0,
-      "ret5": 0.0279,
-      "vol_surge": 1.52,
+      "close": NaN,
+      "ret5": NaN,
+      "vol_surge": 1.17,
       "rsi14": 50.0,
-      "score": 0.1236
+      "score": NaN
     },
     {
-      "ticker": "TITAN.NS",
-      "close": 4811.8,
-      "ret5": 0.0518,
-      "vol_surge": 1.08,
+      "ticker": "ICICIBANK.NS",
+      "close": NaN,
+      "ret5": NaN,
+      "vol_surge": 0.53,
       "rsi14": 50.0,
-      "score": 0.1132
-    },
-    {
-      "ticker": "ULTRACEMCO.NS",
-      "close": 12200.0,
-      "ret5": 0.0279,
-      "vol_surge": 1.35,
-      "rsi14": 50.0,
-      "score": 0.1123
-    },
-    {
-      "ticker": "BAJAJ-AUTO.NS",
-      "close": 10450.0,
-      "ret5": 0.0422,
-      "vol_surge": 1.16,
-      "rsi14": 50.0,
-      "score": 0.1112
+      "score": NaN
     }
   ]
 }
