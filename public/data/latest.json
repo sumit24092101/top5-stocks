@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-17T10:17:08.246560Z",
+  "as_of_ist": "2026-12-18T09:56:21.838209Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
       "ticker": "SUNPHARMA.NS",
-      "close": 2075.0,
-      "ret5": 0.0819,
-      "vol_surge": 1.29,
+      "close": 2165.4,
+      "ret5": 0.1237,
+      "vol_surge": 2.71,
       "rsi14": 50.0,
-      "score": 0.1517
+      "score": 0.2798
     },
     {
-      "ticker": "ITC.NS",
-      "close": 304.4,
-      "ret5": 0.011,
-      "vol_surge": 1.3,
+      "ticker": "CIPLA.NS",
+      "close": 1584.6,
+      "ret5": 0.0592,
+      "vol_surge": 2.11,
       "rsi14": 50.0,
-      "score": 0.0957
+      "score": 0.1878
+    },
+    {
+      "ticker": "BHARTIARTL.NS",
+      "close": 2017.8,
+      "ret5": -0.0031,
+      "vol_surge": 2.1,
+      "rsi14": 50.0,
+      "score": 0.1373
     },
     {
       "ticker": "LT.NS",
-      "close": 4290.0,
+      "close": 4342.5,
       "ret5": 0.043,
-      "vol_surge": 0.86,
+      "vol_surge": 0.91,
       "rsi14": 50.0,
-      "score": 0.0918
+      "score": 0.0951
     },
     {
-      "ticker": "SHREECEM.NS",
-      "close": 23335.0,
-      "ret5": -0.0214,
-      "vol_surge": 1.63,
+      "ticker": "NESTLEIND.NS",
+      "close": 1327.9,
+      "ret5": 0.0312,
+      "vol_surge": 0.95,
       "rsi14": 50.0,
-      "score": 0.0915
-    },
-    {
-      "ticker": "SBILIFE.NS",
-      "close": 1812.5,
-      "ret5": 0.0129,
-      "vol_surge": 1.18,
-      "rsi14": 50.0,
-      "score": 0.0889
+      "score": 0.0881
     }
   ]
 }
