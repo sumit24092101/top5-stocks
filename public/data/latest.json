@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-18T09:56:21.838209Z",
+  "as_of_ist": "2026-12-19T09:31:12.673205Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
       "ticker": "SUNPHARMA.NS",
-      "close": 2165.4,
-      "ret5": 0.1237,
-      "vol_surge": 2.71,
+      "close": 2170.8,
+      "ret5": 0.1265,
+      "vol_surge": 3.05,
       "rsi14": 50.0,
-      "score": 0.2798
+      "score": 0.3012
     },
     {
       "ticker": "CIPLA.NS",
-      "close": 1584.6,
-      "ret5": 0.0592,
-      "vol_surge": 2.11,
+      "close": 1589.5,
+      "ret5": 0.0625,
+      "vol_surge": 2.28,
       "rsi14": 50.0,
-      "score": 0.1878
+      "score": 0.2021
     },
     {
       "ticker": "BHARTIARTL.NS",
-      "close": 2017.8,
-      "ret5": -0.0031,
-      "vol_surge": 2.1,
+      "close": 2002.4,
+      "ret5": -0.0107,
+      "vol_surge": 2.58,
       "rsi14": 50.0,
-      "score": 0.1373
+      "score": 0.1635
     },
     {
       "ticker": "LT.NS",
-      "close": 4342.5,
-      "ret5": 0.043,
-      "vol_surge": 0.91,
+      "close": 4324.8,
+      "ret5": 0.0387,
+      "vol_surge": 1.13,
       "rsi14": 50.0,
-      "score": 0.0951
+      "score": 0.1064
     },
     {
-      "ticker": "NESTLEIND.NS",
-      "close": 1327.9,
-      "ret5": 0.0312,
-      "vol_surge": 0.95,
+      "ticker": "BPCL.NS",
+      "close": 297.2,
+      "ret5": -0.0256,
+      "vol_surge": 1.87,
       "rsi14": 50.0,
-      "score": 0.0881
+      "score": 0.104
     }
   ]
 }
