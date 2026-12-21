@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-20T09:39:08.718869Z",
+  "as_of_ist": "2026-12-21T11:00:21.811912Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
+      "ticker": "DRREDDY.NS",
+      "close": 1327.0,
+      "ret5": -0.0332,
+      "vol_surge": 2.92,
+      "rsi14": 50.0,
+      "score": 0.1681
+    },
+    {
       "ticker": "SUNPHARMA.NS",
-      "close": 2170.8,
-      "ret5": 0.1265,
-      "vol_surge": 3.05,
+      "close": 2160.0,
+      "ret5": 0.0849,
+      "vol_surge": 1.17,
       "rsi14": 50.0,
-      "score": 0.3012
+      "score": 0.1457
     },
     {
-      "ticker": "CIPLA.NS",
-      "close": 1589.5,
-      "ret5": 0.0625,
-      "vol_surge": 2.28,
+      "ticker": "ADANIENT.NS",
+      "close": 2265.8,
+      "ret5": -0.0812,
+      "vol_surge": 13.94,
       "rsi14": 50.0,
-      "score": 0.2021
-    },
-    {
-      "ticker": "BHARTIARTL.NS",
-      "close": 2002.4,
-      "ret5": -0.0107,
-      "vol_surge": 2.58,
-      "rsi14": 50.0,
-      "score": 0.1635
-    },
-    {
-      "ticker": "LT.NS",
-      "close": 4324.8,
-      "ret5": 0.0387,
-      "vol_surge": 1.13,
-      "rsi14": 50.0,
-      "score": 0.1064
+      "score": 0.1351
     },
     {
       "ticker": "BPCL.NS",
-      "close": 297.2,
-      "ret5": -0.0256,
-      "vol_surge": 1.87,
+      "close": 297.0,
+      "ret5": -0.012,
+      "vol_surge": 1.58,
       "rsi14": 50.0,
-      "score": 0.104
+      "score": 0.0955
+    },
+    {
+      "ticker": "LT.NS",
+      "close": 4290.0,
+      "ret5": 0.0274,
+      "vol_surge": 0.87,
+      "rsi14": 50.0,
+      "score": 0.08
     }
   ]
 }
