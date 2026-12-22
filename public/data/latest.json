@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-21T11:00:21.811912Z",
+  "as_of_ist": "2026-12-22T10:37:49.896981Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
-      "ticker": "DRREDDY.NS",
-      "close": 1327.0,
-      "ret5": -0.0332,
-      "vol_surge": 2.92,
-      "rsi14": 50.0,
-      "score": 0.1681
-    },
-    {
       "ticker": "SUNPHARMA.NS",
-      "close": 2160.0,
-      "ret5": 0.0849,
-      "vol_surge": 1.17,
+      "close": 2150.0,
+      "ret5": 0.0526,
+      "vol_surge": 0.66,
       "rsi14": 50.0,
-      "score": 0.1457
+      "score": 0.0861
     },
     {
-      "ticker": "ADANIENT.NS",
-      "close": 2265.8,
-      "ret5": -0.0812,
-      "vol_surge": 13.94,
+      "ticker": "TITAN.NS",
+      "close": 4800.0,
+      "ret5": 0.0032,
+      "vol_surge": 1.2,
       "rsi14": 50.0,
-      "score": 0.1351
+      "score": 0.0829
     },
     {
-      "ticker": "BPCL.NS",
-      "close": 297.0,
-      "ret5": -0.012,
-      "vol_surge": 1.58,
+      "ticker": "DIVISLAB.NS",
+      "close": 12924.0,
+      "ret5": 0.0003,
+      "vol_surge": 1.1,
       "rsi14": 50.0,
-      "score": 0.0955
+      "score": 0.0737
     },
     {
-      "ticker": "LT.NS",
-      "close": 4290.0,
-      "ret5": 0.0274,
-      "vol_surge": 0.87,
+      "ticker": "KOTAKBANK.NS",
+      "close": 514.25,
+      "ret5": -0.0038,
+      "vol_surge": 1.08,
       "rsi14": 50.0,
-      "score": 0.08
+      "score": 0.0692
+    },
+    {
+      "ticker": "NTPC.NS",
+      "close": 317.9,
+      "ret5": -0.0034,
+      "vol_surge": 1.06,
+      "rsi14": 50.0,
+      "score": 0.0682
     }
   ]
 }
