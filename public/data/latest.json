@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-23T10:39:11.099268Z",
+  "as_of_ist": "2026-12-24T10:47:31.318084Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
+      "ticker": "GRASIM.NS",
+      "close": 3123.4,
+      "ret5": 0.005,
+      "vol_surge": 1.21,
+      "rsi14": 50.0,
+      "score": 0.0847
+    },
+    {
+      "ticker": "IOC.NS",
+      "close": 146.69,
+      "ret5": 0.03,
+      "vol_surge": 0.83,
+      "rsi14": 50.0,
+      "score": 0.0794
+    },
+    {
+      "ticker": "SHREECEM.NS",
+      "close": 21995.0,
+      "ret5": -0.0574,
+      "vol_surge": 1.81,
+      "rsi14": 50.0,
+      "score": 0.0746
+    },
+    {
       "ticker": "CIPLA.NS",
-      "close": 1564.5,
-      "ret5": 0.0372,
-      "vol_surge": 1.22,
+      "close": 1536.6,
+      "ret5": 0.0106,
+      "vol_surge": 0.94,
       "rsi14": 50.0,
-      "score": 0.1113
+      "score": 0.0714
     },
     {
-      "ticker": "ASIANPAINT.NS",
-      "close": 2515.0,
-      "ret5": -0.0264,
-      "vol_surge": 1.59,
+      "ticker": "DIVISLAB.NS",
+      "close": 12929.0,
+      "ret5": 0.0153,
+      "vol_surge": 0.73,
       "rsi14": 50.0,
-      "score": 0.0848
-    },
-    {
-      "ticker": "MARUTI.NS",
-      "close": 13450.0,
-      "ret5": -0.011,
-      "vol_surge": 1.4,
-      "rsi14": 50.0,
-      "score": 0.0848
-    },
-    {
-      "ticker": "COALINDIA.NS",
-      "close": 382.4,
-      "ret5": 0.0005,
-      "vol_surge": 1.25,
-      "rsi14": 50.0,
-      "score": 0.0839
-    },
-    {
-      "ticker": "TITAN.NS",
-      "close": 4845.0,
-      "ret5": 0.0234,
-      "vol_surge": 0.97,
-      "rsi14": 50.0,
-      "score": 0.0833
+      "score": 0.0609
     }
   ]
 }
