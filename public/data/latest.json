@@ -1,5 +1,5 @@
 {
-  "as_of_ist": "2026-12-24T10:47:31.318084Z",
+  "as_of_ist": "2026-12-25T10:56:52.185441Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
@@ -7,9 +7,9 @@
       "ticker": "GRASIM.NS",
       "close": 3123.4,
       "ret5": 0.005,
-      "vol_surge": 1.21,
+      "vol_surge": 1.19,
       "rsi14": 50.0,
-      "score": 0.0847
+      "score": 0.0831
     },
     {
       "ticker": "IOC.NS",
@@ -17,7 +17,7 @@
       "ret5": 0.03,
       "vol_surge": 0.83,
       "rsi14": 50.0,
-      "score": 0.0794
+      "score": 0.0795
     },
     {
       "ticker": "SHREECEM.NS",
@@ -31,17 +31,17 @@
       "ticker": "CIPLA.NS",
       "close": 1536.6,
       "ret5": 0.0106,
-      "vol_surge": 0.94,
+      "vol_surge": 0.93,
       "rsi14": 50.0,
-      "score": 0.0714
+      "score": 0.0707
     },
     {
       "ticker": "DIVISLAB.NS",
       "close": 12929.0,
       "ret5": 0.0153,
-      "vol_surge": 0.73,
+      "vol_surge": 0.72,
       "rsi14": 50.0,
-      "score": 0.0609
+      "score": 0.0604
     }
   ]
 }
