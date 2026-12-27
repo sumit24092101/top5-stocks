@@ -1,5 +1,5 @@
 {
-  "as_of_ist": "2026-12-26T10:28:29.055697Z",
+  "as_of_ist": "2026-12-27T10:37:06.692895Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
