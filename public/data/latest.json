@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-27T10:37:06.692895Z",
+  "as_of_ist": "2026-12-28T12:05:03.688656Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
-      "ticker": "GRASIM.NS",
-      "close": 3123.4,
-      "ret5": 0.005,
-      "vol_surge": 1.19,
+      "ticker": "DRREDDY.NS",
+      "close": 1358.5,
+      "ret5": -0.0196,
+      "vol_surge": 2.17,
       "rsi14": 50.0,
-      "score": 0.0831
+      "score": 0.1287
     },
     {
-      "ticker": "IOC.NS",
-      "close": 146.69,
-      "ret5": 0.03,
-      "vol_surge": 0.83,
+      "ticker": "ITC.NS",
+      "close": 297.2,
+      "ret5": -0.0256,
+      "vol_surge": 2.15,
       "rsi14": 50.0,
-      "score": 0.0795
+      "score": 0.1229
+    },
+    {
+      "ticker": "ADANIPORTS.NS",
+      "close": 1835.8,
+      "ret5": 0.0057,
+      "vol_surge": 1.08,
+      "rsi14": 50.0,
+      "score": 0.0765
     },
     {
       "ticker": "SHREECEM.NS",
-      "close": 21995.0,
-      "ret5": -0.0574,
-      "vol_surge": 1.81,
+      "close": 22300.0,
+      "ret5": -0.0474,
+      "vol_surge": 1.71,
       "rsi14": 50.0,
-      "score": 0.0746
+      "score": 0.0764
     },
     {
-      "ticker": "CIPLA.NS",
-      "close": 1536.6,
-      "ret5": 0.0106,
-      "vol_surge": 0.93,
+      "ticker": "IOC.NS",
+      "close": 146.98,
+      "ret5": 0.0137,
+      "vol_surge": 0.9,
       "rsi14": 50.0,
-      "score": 0.0707
-    },
-    {
-      "ticker": "DIVISLAB.NS",
-      "close": 12929.0,
-      "ret5": 0.0153,
-      "vol_surge": 0.72,
-      "rsi14": 50.0,
-      "score": 0.0604
+      "score": 0.0708
     }
   ]
 }
