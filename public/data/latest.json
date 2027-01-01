@@ -1,47 +1,47 @@
 {
-  "as_of_ist": "2026-12-31T11:24:47.316371Z",
+  "as_of_ist": "2027-01-01T11:37:52.829766Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
     {
-      "ticker": "BAJAJ-AUTO.NS",
-      "close": 10840.0,
-      "ret5": 0.0473,
-      "vol_surge": 1.55,
-      "rsi14": 50.0,
-      "score": 0.1412
-    },
-    {
-      "ticker": "KOTAKBANK.NS",
-      "close": 521.7,
-      "ret5": 0.0217,
-      "vol_surge": 1.2,
-      "rsi14": 50.0,
-      "score": 0.0975
-    },
-    {
-      "ticker": "ULTRACEMCO.NS",
-      "close": 11590.0,
-      "ret5": -0.0285,
-      "vol_surge": 1.72,
-      "rsi14": 50.0,
-      "score": 0.0917
-    },
-    {
       "ticker": "EICHERMOT.NS",
-      "close": 8485.5,
-      "ret5": 0.0097,
-      "vol_surge": 1.18,
+      "close": 8846.0,
+      "ret5": 0.0613,
+      "vol_surge": 3.25,
       "rsi14": 50.0,
-      "score": 0.0866
+      "score": 0.249
     },
     {
-      "ticker": "POWERGRID.NS",
-      "close": 272.9,
-      "ret5": 0.0175,
-      "vol_surge": 1.04,
+      "ticker": "SHREECEM.NS",
+      "close": 22100.0,
+      "ret5": 0.0048,
+      "vol_surge": 1.38,
       "rsi14": 50.0,
-      "score": 0.0834
+      "score": 0.0956
+    },
+    {
+      "ticker": "BAJAJ-AUTO.NS",
+      "close": 10845.0,
+      "ret5": 0.0443,
+      "vol_surge": 0.79,
+      "rsi14": 50.0,
+      "score": 0.0883
+    },
+    {
+      "ticker": "NESTLEIND.NS",
+      "close": 1310.0,
+      "ret5": 0.0222,
+      "vol_surge": 0.98,
+      "rsi14": 50.0,
+      "score": 0.0831
+    },
+    {
+      "ticker": "IOC.NS",
+      "close": 144.71,
+      "ret5": 0.0071,
+      "vol_surge": 1.08,
+      "rsi14": 50.0,
+      "score": 0.0776
     }
   ]
 }
