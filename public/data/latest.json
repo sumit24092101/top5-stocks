@@ -1,5 +1,5 @@
 {
-  "as_of_ist": "2027-01-01T11:37:52.829766Z",
+  "as_of_ist": "2027-01-02T10:41:35.700975Z",
   "universe": "NIFTY50",
   "method": "momentum + volume (stable fallback)",
   "picks": [
@@ -41,7 +41,7 @@
       "ret5": 0.0071,
       "vol_surge": 1.08,
       "rsi14": 50.0,
-      "score": 0.0776
+      "score": 0.0777
     }
   ]
 }
